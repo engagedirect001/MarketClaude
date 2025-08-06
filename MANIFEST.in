@@ -1,0 +1,15 @@
+include README.md
+include LICENSE  
+include VERSION
+include CHANGELOG.md
+include pyproject.toml
+recursive-include MarketClaude *.md *.json *.yaml *.yml *.py
+recursive-include setup *.py *.json *.yaml *.yml
+recursive-include config *.json *.yaml *.yml
+recursive-include profiles *.json *.yaml *.yml  
+recursive-include Docs *.md
+global-exclude *.pyc
+global-exclude __pycache__
+global-exclude .git*
+global-exclude .pytest_cache
+global-exclude *.egg-info
